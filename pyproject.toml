@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "qssh"
-version = "0.2.10"
+version = "0.2.12"
 description = "Quick SSH session manager - save your VM credentials and connect with a single command"
 readme = "README.md"
 license = "MIT"
@@ -20,7 +20,6 @@ classifiers = [
     "Intended Audience :: System Administrators",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
     "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
