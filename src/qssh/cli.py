@@ -221,6 +221,11 @@ def edit_session(name: str):
     
     # Gather updated info
     new_name = Prompt.ask("[bold]Name[/]", default=session.name)
+    if new_name.startswith("-") or new_name in main.commands:
+        console.print(f"[red]Invalid session name '[bold]{new_name}[/bold]'. Choose a name that isn't a command and doesn't start with '-'.[/]")
+        console.print(f"[dim]Use 'qssh edit {name}' to try again.[/]")
+        sys.exit(1)
+
     host = Prompt.ask("[bold]Host[/]", default=session.host)
     username = Prompt.ask("[bold]Username[/]", default=session.username)
     port = Prompt.ask("[bold]Port[/]", default=str(session.port))
